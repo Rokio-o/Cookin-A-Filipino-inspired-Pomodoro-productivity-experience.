@@ -179,3 +179,5 @@ Each completed 25-minute Pomodoro session rewards **₱25**.
 ## Developed by
 
 **Jeancess Gallo** — Computer Science
+
+# Cookin--A-Filipino-inspired-Pomodoro-productivity-experience.
